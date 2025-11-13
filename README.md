@@ -1,7 +1,7 @@
 # Burp Suite Extension Installation Guide
-## JSON Formatter & Prettifier
+## SSE JSON Formatter & Prettifier
 
-This guide will walk you through installing the JSON Formatter extension in Burp Suite Professional.
+This guide will walk you through installing the SSE Json Formatter extension in Burp Suite Professional.
 
 ---
 
